@@ -1,0 +1,14 @@
+C:\Users\Sibmag\source\repos\PrototypeDZ\PrototypeDZ\bin\Debug\net10.0\PrototypeDZ.exe
+C:\Users\Sibmag\source\repos\PrototypeDZ\PrototypeDZ\bin\Debug\net10.0\PrototypeDZ.deps.json
+C:\Users\Sibmag\source\repos\PrototypeDZ\PrototypeDZ\bin\Debug\net10.0\PrototypeDZ.runtimeconfig.json
+C:\Users\Sibmag\source\repos\PrototypeDZ\PrototypeDZ\bin\Debug\net10.0\PrototypeDZ.dll
+C:\Users\Sibmag\source\repos\PrototypeDZ\PrototypeDZ\bin\Debug\net10.0\PrototypeDZ.pdb
+C:\Users\Sibmag\source\repos\PrototypeDZ\PrototypeDZ\obj\Debug\net10.0\PrototypeDZ.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sibmag\source\repos\PrototypeDZ\PrototypeDZ\obj\Debug\net10.0\PrototypeDZ.AssemblyInfoInputs.cache
+C:\Users\Sibmag\source\repos\PrototypeDZ\PrototypeDZ\obj\Debug\net10.0\PrototypeDZ.AssemblyInfo.cs
+C:\Users\Sibmag\source\repos\PrototypeDZ\PrototypeDZ\obj\Debug\net10.0\PrototypeDZ.csproj.CoreCompileInputs.cache
+C:\Users\Sibmag\source\repos\PrototypeDZ\PrototypeDZ\obj\Debug\net10.0\PrototypeDZ.dll
+C:\Users\Sibmag\source\repos\PrototypeDZ\PrototypeDZ\obj\Debug\net10.0\refint\PrototypeDZ.dll
+C:\Users\Sibmag\source\repos\PrototypeDZ\PrototypeDZ\obj\Debug\net10.0\PrototypeDZ.pdb
+C:\Users\Sibmag\source\repos\PrototypeDZ\PrototypeDZ\obj\Debug\net10.0\PrototypeDZ.genruntimeconfig.cache
+C:\Users\Sibmag\source\repos\PrototypeDZ\PrototypeDZ\obj\Debug\net10.0\ref\PrototypeDZ.dll
